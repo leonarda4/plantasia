@@ -1,4 +1,4 @@
-# enactive desert
+# Plantasia
 
 A local camera installation: draw a rectangle around an object, detect people's body silhouettes, and let their proximity control a continuous sine tone. **Proximity is now the default mode and controls the actual audio amplitude.** Pitch stays independent so you can choose the frequency on location.
 
